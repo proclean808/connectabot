@@ -1,0 +1,7 @@
+{
+  "name": "ConnectaBot",
+  "endpoint": "owner-mediated-relay",
+  "voice_prerequisite": true,
+  "bots": ["Chief of Staff", "ConvoLO Dispatcher"],
+  "status": "unverified"
+}
