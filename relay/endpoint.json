@@ -1,0 +1,20 @@
+{
+  "endpoint": "owner-mediated-relay",
+  "owner": "Jonathan Behrendt",
+  "relay_type": "owner-mediated",
+  "phones": ["Alpha", "Beta"],
+  "voice_control_plane": "cli",
+  "voice_prerequisite": true,
+  "bluetooth": {
+    "sink": "Kia K4 console",
+    "limit": "single-phone-audio",
+    "umbilical": "USB-C between Alpha and Beta"
+  },
+  "shared_tree": {
+    "root": "~/convolo-plane/",
+    "folders": ["inbox", "outbox", "state", "voice", "cli", "logs"],
+    "cli_entrypoint": "~/convolo-plane/cli/entrypoint.sh"
+  },
+  "status": "defined",
+  "verified": false
+}
